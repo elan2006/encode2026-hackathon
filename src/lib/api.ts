@@ -3,7 +3,7 @@ import type { AnalyzeRequest, AnalyzeResponse, Message } from "@/types";
  * Backend base URL
  * Make sure FastAPI is running on this address
  */
-const API_BASE_URL = "http://127.0.0.1:53300";
+const API_BASE_URL = "https://encoding2025-hackathon.onrender.com";
 
 /**
  * Call backend to analyze product
