@@ -4,6 +4,7 @@ import type { AnalyzeRequest, AnalyzeResponse, Message } from "@/types";
  * Make sure FastAPI is running on this address
  */
 const API_BASE_URL = "https://encoding2025-hackathon.onrender.com";
+// const API_BASE_URL = "http://localhost:53300";
 
 /**
  * Call backend to analyze product
@@ -14,7 +15,7 @@ export async function analyzeProduct(
   const formData = new FormData();
 
   // Backend-required fields
-  formData.append("model", "gemini-2.5-flash-lite");
+  formData.append("model", "gemini-2.5-flash");
   formData.append("prompt", request.barcode || request.message || "");
 
   // Add conversation history if available
